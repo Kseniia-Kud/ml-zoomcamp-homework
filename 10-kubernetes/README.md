@@ -8,9 +8,9 @@ cluster created with `kind`.
 | Question | Answer |
 |---|---|
 | Q1. Prediction from the local Docker container | 0.770 (`0.769799`) |
-| Q2. Environment check | not graded |
-| Q3. What runs on a Node | Pod |
-| Q4. Service type for internal access | ClusterIP |
+| Q2. Kind and kubectl versions | 0.33.0 and v5.7.1 |
+| Q3. Smallest deployable compute unit | Pod |
+| Q4. Service type | ClusterIP |
 | Q5. Command to load a local image into kind | `kind load docker-image` |
 | Q6. Container port | 9696 |
 | Q7. Service selector label | `app: subscription` |
